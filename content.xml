@@ -1,0 +1,982 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260505191414I10WHN</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260505191414GK235Q</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Transacciones en MySQL</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>en</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1777995066496</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mossctia-rs9plo8fb</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Concreción curricular de la SdA</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Concreción curricular de la SdA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Concreción curricular de la SdA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Concreción curricular de la SdA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mossctia-rs9plo8fb</odePageId>
+      <odeBlockId>20260427190453GUGFBJ</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mossctia-rs9plo8fb</odePageId>
+          <odeBlockId>20260427190453GUGFBJ</odeBlockId>
+          <odeIdeviceId>20260427193536438VJB</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div>
+            <dl>
+                <div class="inline"><dt><span title="Duración">Duración</span></dt><dd>00:01</dd></div>
+                <div class="inline"><dt><span title=""></span></dt><dd></dd></div>
+            </dl><p>Esta situación de aprendizaje se dirige a alumnado de formación profesional que esté cursando el módulo de Bases de Datos (Primer curso del CFGS de Desarrollo de Aplicaciones Web o Primer curso del CFGS de Desarrollo de Aplicaciones Multiplataforma.</p>
+<hr>
+<h5><strong>Agrupamientos y organización espacial</strong><br></h5>
+<p>Siguiendo los principios del DUA, se emplearán diferentes agrupamientos que fomentan la participación, la cooperación y la atención a la diversidad:</p>
+<p><strong>Gran grupo</strong></p>
+<p>Se utilizará este tipo de agrupamiento para realizar la introducción conceptual a las transacciones, para las puestas en común, losdebates guiados y para visualización de ejemplos reales.<br></p>
+<p><strong>Parejas</strong></p>
+<p>Para la resolución asistida de ejercicios prácticos con sentencias START TRANSACTION, COMMIT y ROLLBACK.<br><br><strong>Pequeños grupos (3–4 personas)</strong></p>
+<p>Para el desarrollo de los productos finales: Infografía interactiva y Producto multimedia en formato video.<br></p>
+<p><strong>Trabajo individual</strong></p>
+<p>Prácticas individuales de procedimientos almacenados con MySQL aplicando transacciones individuales.</p>
+<p>También se utilizará este agrupamiento para la realización de la reflexión final y la autoevaluación.</p>
+<hr>
+<h5><strong>Organización espacial</strong></h5>
+<p><br>Aula de informática configurada con puestos con ordenador individual en los que se dispone de&nbsp;Software de gestión de bases de datos instalado.</p>
+<p>Se utilizará aula virtual en entorno Teams para el acceso a todo el material necesario para la realización de la actividad, para la entrega de resultados y para el seguimiento y evaluación.<br></p>
+<hr>
+<h5><strong>Temporalización</strong></h5>
+<p><br>Duración total: 8 sesiones de 55 minutos</p>
+<p><img src="{{context_path}}/content/resources/20260427193536438VJB/temporalizacion.PNG" width="780" height="661" alt="Temporalización de la SdA"><br>&nbsp;</p>
+<hr>
+<h5><br><strong>Productos finales elaborados por el alumnado</strong></h5>
+<p><br>El alumnado desarrollará diversos productos, permitiendo múltiples formas de expresión (DUA):</p>
+<p><strong>Infografía interactiva&nbsp;</strong><br></p>
+<p>Contenido mínimo:</p>
+<ul>
+<li>Qué es una transacción.</li>
+<li>Principios ACID.</li>
+<li>Ejemplo visual de una transacción en MySQL.</li>
+<li>Diferencia entre COMMIT y ROLLBACK.</li>
+<li>Incluirá características interactivas (al menos dos de las siguientes): Botones desplegables, enlaces, animaciones, mini cuestionario o hotspots.</li>
+</ul>
+<p><br><strong>Producto multimedia </strong>(video)</p>
+<ul>
+<li>VídeoTutorial práctico de uso de transacciones en MySQL.</li>
+<li>Incluye captura de pantalla y narración.</li>
+</ul>
+<hr>
+<h5><strong>Herramientas tecnológicas y recursos</strong></h5>
+<p><br><strong>Para el alumnado</strong><br></p>
+<ul>
+<li>MySQL / MariaDB</li>
+<li>MySQL Workbench o phpMyAdmin</li>
+<li>Canva / Genially → infografía interactiva</li>
+<li>OBS Studio / Clipchamp / Filmora → vídeo</li>
+<li>Aula virtual → Teams</li>
+</ul>
+<p><strong>Para el profesorado</strong></p>
+<ul>
+<li>Aula virtual para gestión y evaluación → Teams</li>
+<li>Proyector o pantalla digital.</li>
+</ul>
+<p><strong>Recursos complementarios</strong></p>
+<ul>
+<li>Documentación oficial de MySQL (transacciones y motores de almacenamiento).<br></li>
+<li>Referencia en W3Schools.</li>
+<li><a href="https://github.com/higorvaluar/sql_study_roadmap" id="link_0">SQL Study Roadmap – MySQL</a></li>
+<li><a href="https://github.com/aadilalisaiyed/ACID-properties-MySQL" id="link_1">ACID Properties – MySQL</a></li>
+</ul>
+<p><br></p><p class="clearfix"></p></div>
+            </div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260427193536438VJB","textInfoDurationInput":"00:01","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Esta situación de aprendizaje se dirige a alumnado de formación profesional que esté cursando el módulo de Bases de Datos (Primer curso del CFGS de Desarrollo de Aplicaciones Web o Primer curso del CFGS de Desarrollo de Aplicaciones Multiplataforma.</p>\n<hr />\n<h5><strong>Agrupamientos y organización espacial</strong><br /></h5>\n<p>Siguiendo los principios del DUA, se emplearán diferentes agrupamientos que fomentan la participación, la cooperación y la atención a la diversidad:</p>\n<p><strong>Gran grupo</strong></p>\n<p>Se utilizará este tipo de agrupamiento para realizar la introducción conceptual a las transacciones, para las puestas en común, losdebates guiados y para visualización de ejemplos reales.<br /></p>\n<p><strong>Parejas</strong></p>\n<p>Para la resolución asistida de ejercicios prácticos con sentencias START TRANSACTION, COMMIT y ROLLBACK.<br /><br /><strong>Pequeños grupos (3–4 personas)</strong></p>\n<p>Para el desarrollo de los productos finales: Infografía interactiva y Producto multimedia en formato video.<br /></p>\n<p><strong>Trabajo individual</strong></p>\n<p>Prácticas individuales de procedimientos almacenados con MySQL aplicando transacciones individuales.</p>\n<p>También se utilizará este agrupamiento para la realización de la reflexión final y la autoevaluación.</p>\n<hr />\n<h5><strong>Organización espacial</strong></h5>\n<p><br />Aula de informática configurada con puestos con ordenador individual en los que se dispone de Software de gestión de bases de datos instalado.</p>\n<p>Se utilizará aula virtual en entorno Teams para el acceso a todo el material necesario para la realización de la actividad, para la entrega de resultados y para el seguimiento y evaluación.<br /></p>\n<hr />\n<h5><strong>Temporalización</strong></h5>\n<p><br />Duración total: 8 sesiones de 55 minutos</p>\n<p><img src=\"{{context_path}}/content/resources/20260427193536438VJB/temporalizacion.PNG\" width=\"780\" height=\"661\" alt=\"Temporalización de la SdA\" /><br /> </p>\n<hr />\n<h5><br /><strong>Productos finales elaborados por el alumnado</strong></h5>\n<p><br />El alumnado desarrollará diversos productos, permitiendo múltiples formas de expresión (DUA):</p>\n<p><strong>Infografía interactiva </strong><br /></p>\n<p>Contenido mínimo:</p>\n<ul>\n<li>Qué es una transacción.</li>\n<li>Principios ACID.</li>\n<li>Ejemplo visual de una transacción en MySQL.</li>\n<li>Diferencia entre COMMIT y ROLLBACK.</li>\n<li>Incluirá características interactivas (al menos dos de las siguientes): Botones desplegables, enlaces, animaciones, mini cuestionario o hotspots.</li>\n</ul>\n<p><br /><strong>Producto multimedia </strong>(video)</p>\n<ul>\n<li>VídeoTutorial práctico de uso de transacciones en MySQL.</li>\n<li>Incluye captura de pantalla y narración.</li>\n</ul>\n<hr />\n<h5><strong>Herramientas tecnológicas y recursos</strong></h5>\n<p><br /><strong>Para el alumnado</strong><br /></p>\n<ul>\n<li>MySQL / MariaDB</li>\n<li>MySQL Workbench o phpMyAdmin</li>\n<li>Canva / Genially → infografía interactiva</li>\n<li>OBS Studio / Clipchamp / Filmora → vídeo</li>\n<li>Aula virtual → Teams</li>\n</ul>\n<p><strong>Para el profesorado</strong></p>\n<ul>\n<li>Aula virtual para gestión y evaluación → Teams</li>\n<li>Proyector o pantalla digital.</li>\n</ul>\n<p><strong>Recursos complementarios</strong></p>\n<ul>\n<li>Documentación oficial de MySQL (transacciones y motores de almacenamiento).<br /></li>\n<li>Referencia en W3Schools.</li>\n<li><a href=\"https://github.com/higorvaluar/sql_study_roadmap\" id=\"link_0\">SQL Study Roadmap – MySQL</a></li>\n<li><a href=\"https://github.com/aadilalisaiyed/ACID-properties-MySQL\" id=\"link_1\">ACID Properties – MySQL</a></li>\n</ul>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mossctif-zb4mls19g</odePageId>
+  <odeParentPageId>page-mossctia-rs9plo8fb</odeParentPageId>
+  <pageName>1. Intención educativa</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1. Intención educativa</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1. Intención educativa</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>1. Intención educativa</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mossctif-zb4mls19g</odePageId>
+      <odeBlockId>20260427190453XQNXXF</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mossctif-zb4mls19g</odePageId>
+          <odeBlockId>20260427190453XQNXXF</odeBlockId>
+          <odeIdeviceId>20260427201826453UK5</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><h5><strong>Justificación del desarrollo de la Situación de Aprendizaje y su impacto esperado</strong></h5>
+<p style="text-align: justify;"><br>La presente Situación de Aprendizaje (SdA), centrada en el uso de transacciones en MySQL, se justifica por la relevancia técnica y profesional de este contenido dentro del módulo de Bases de Datos del primer curso del CFGS de Desarrollo de Aplicaciones Web.</p>
+<p style="text-align: justify;">Las transacciones constituyen un concepto clave en el diseño y gestión de bases de datos profesionales, ya que garantizan la integridad, consistencia y fiabilidad de los datos, especialmente en aplicaciones web reales como sistemas de comercio electrónico, banca en línea o gestión de usuarios. Por ello, su correcto conocimiento y uso resulta imprescindible para el futuro desempeño profesional del alumnado.</p>
+<p style="text-align: justify;">Desde el punto de vista pedagógico, esta SdA:</p>
+<ul>
+<li style="text-align: justify;">Supera un enfoque meramente teórico, apostando por un aprendizaje práctico y aplicado, basado en situaciones reales.</li>
+<li style="text-align: justify;">Favorece el aprendizaje significativo, al contextualizar el uso de transacciones en problemas cercanos al ámbito laboral.</li>
+<li style="text-align: justify;">Incorpora metodologías activas y el trabajo cooperativo, alineadas con el Diseño Universal para el Aprendizaje (DUA).</li>
+</ul>
+<hr>
+<h5><br><strong>Impacto esperado en el alumnado</strong></h5>
+<p style="text-align: justify;"><br>Se espera que el desarrollo de esta SdA tenga un impacto positivo en varios niveles:</p>
+<ul>
+<li style="text-align: justify;"><strong>Competencial</strong>: el alumnado será capaz de diseñar y ejecutar transacciones en MySQL de forma correcta y consciente.</li>
+<li style="text-align: justify;"><strong>Digital y comunicativo</strong>: a través de la creación de una infografía y un vídeo técnico, mejorará sus competencias digitales y su capacidad de comunicar contenidos tecnológicos.</li>
+<li style="text-align: justify;"><strong>Profesional</strong>: el alumnado comprenderá la importancia de la calidad, la seguridad y la responsabilidad en la gestión de datos, valores esenciales en el sector TIC.</li>
+<li style="text-align: justify;"><strong>Motivacional</strong>: la creación de productos digitales y la simulación de situaciones reales aumentan la implicación y el interés por el módulo.<br></li>
+</ul>
+<hr>
+<h5><strong>Relación de la Situación de Aprendizaje con los ODS y los Retos del Siglo XXI</strong></h5>
+<p><br>Esta Situación de Aprendizaje se alinea de forma directa con varios Objetivos de Desarrollo Sostenible (ODS) y con los retos educativos, sociales y tecnológicos del siglo XXI.</p>
+<h6 style="text-align: justify;"><strong>Relación con los Objetivos de Desarrollo Sostenible (ODS)</strong></h6>
+<p style="text-align: justify;"><br><strong>ODS 4 – Educación de calidad</strong><br></p>
+<p style="text-align: justify;">La SdA promueve una educación inclusiva y equitativa mediante:</p>
+<ul>
+<li style="text-align: justify;">Metodologías activas.</li>
+<li style="text-align: justify;">Uso de tecnologías digitales.</li>
+<li style="text-align: justify;">Adaptación a diferentes ritmos y estilos de aprendizaje (DUA). Contribuye a una formación técnica sólida y actualizada, orientada a la empleabilidad.<br></li>
+</ul>
+<p style="text-align: justify;"><strong>ODS 8 – Trabajo decente y crecimiento económico</strong></p>
+<p style="text-align: justify;">El aprendizaje de transacciones en bases de datos prepara al alumnado para:</p>
+<ul>
+<li style="text-align: justify;">Entornos laborales reales del sector tecnológico.</li>
+<li style="text-align: justify;">Desarrollo de software fiable y seguro. Esto mejora su empleabilidad futura y su capacidad para integrarse en el mercado laboral TIC.</li>
+</ul>
+<p><strong>ODS 9 – Industria, innovación e infraestructura</strong><br></p>
+<p>El uso de bases de datos robustas y transaccionales es esencial para:</p>
+<ul>
+<li style="text-align: justify;">El desarrollo de infraestructuras digitales.</li>
+<li style="text-align: justify;">La innovación tecnológica. La SdA fomenta el pensamiento técnico orientado a sistemas eficientes y sostenibles.<br>&nbsp;</li>
+</ul>
+<p><strong>Relación con los Retos del Siglo XXI</strong></p>
+<p>Esta Situación de Aprendizaje contribuye a afrontar varios de los grandes retos actuales:</p>
+<ul>
+<li style="text-align: justify;"><strong>Transformación digital</strong></li>
+</ul>
+<p>Uso responsable y eficiente de tecnologías de la información.<br>Comprensión del papel crítico de los datos en la sociedad digital.</p>
+<ul>
+<li><strong>Pensamiento crítico y resolución de problemas</strong></li>
+</ul>
+<p>Análisis de errores y toma de decisiones técnicas (commit vs rollback).<br>Simulación de fallos y consecuencias.<br></p>
+<ul>
+<li><strong>Comunicación y creatividad</strong></li>
+</ul>
+<p>Elaboración de infografías y vídeos técnicos.<br>Traducción de conceptos complejos a formatos comprensibles.<br></p>
+<ul>
+<li><strong>Trabajo colaborativo</strong></li>
+</ul>
+<p>Desarrollo de productos en equipo.<br>Responsabilidad compartida y organización del trabajo.<br></p>
+<ul>
+<li><strong>Aprendizaje a lo largo de la vida</strong></li>
+</ul>
+<p>Uso de repositorios, documentación y recursos digitales.<br>Fomento de la autonomía en el aprendizaje técnico.<br>&nbsp;<br></p><p class="clearfix"></p></div>
+            </div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260427201826453UK5","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h5><strong>Justificación del desarrollo de la Situación de Aprendizaje y su impacto esperado</strong></h5>\n<p style=\"text-align: justify;\"><br />La presente Situación de Aprendizaje (SdA), centrada en el uso de transacciones en MySQL, se justifica por la relevancia técnica y profesional de este contenido dentro del módulo de Bases de Datos del primer curso del CFGS de Desarrollo de Aplicaciones Web.</p>\n<p style=\"text-align: justify;\">Las transacciones constituyen un concepto clave en el diseño y gestión de bases de datos profesionales, ya que garantizan la integridad, consistencia y fiabilidad de los datos, especialmente en aplicaciones web reales como sistemas de comercio electrónico, banca en línea o gestión de usuarios. Por ello, su correcto conocimiento y uso resulta imprescindible para el futuro desempeño profesional del alumnado.</p>\n<p style=\"text-align: justify;\">Desde el punto de vista pedagógico, esta SdA:</p>\n<ul>\n<li style=\"text-align: justify;\">Supera un enfoque meramente teórico, apostando por un aprendizaje práctico y aplicado, basado en situaciones reales.</li>\n<li style=\"text-align: justify;\">Favorece el aprendizaje significativo, al contextualizar el uso de transacciones en problemas cercanos al ámbito laboral.</li>\n<li style=\"text-align: justify;\">Incorpora metodologías activas y el trabajo cooperativo, alineadas con el Diseño Universal para el Aprendizaje (DUA).</li>\n</ul>\n<hr />\n<h5><br /><strong>Impacto esperado en el alumnado</strong></h5>\n<p style=\"text-align: justify;\"><br />Se espera que el desarrollo de esta SdA tenga un impacto positivo en varios niveles:</p>\n<ul>\n<li style=\"text-align: justify;\"><strong>Competencial</strong>: el alumnado será capaz de diseñar y ejecutar transacciones en MySQL de forma correcta y consciente.</li>\n<li style=\"text-align: justify;\"><strong>Digital y comunicativo</strong>: a través de la creación de una infografía y un vídeo técnico, mejorará sus competencias digitales y su capacidad de comunicar contenidos tecnológicos.</li>\n<li style=\"text-align: justify;\"><strong>Profesional</strong>: el alumnado comprenderá la importancia de la calidad, la seguridad y la responsabilidad en la gestión de datos, valores esenciales en el sector TIC.</li>\n<li style=\"text-align: justify;\"><strong>Motivacional</strong>: la creación de productos digitales y la simulación de situaciones reales aumentan la implicación y el interés por el módulo.<br /></li>\n</ul>\n<hr />\n<h5><strong>Relación de la Situación de Aprendizaje con los ODS y los Retos del Siglo XXI</strong></h5>\n<p><br />Esta Situación de Aprendizaje se alinea de forma directa con varios Objetivos de Desarrollo Sostenible (ODS) y con los retos educativos, sociales y tecnológicos del siglo XXI.</p>\n<h6 style=\"text-align: justify;\"><strong>Relación con los Objetivos de Desarrollo Sostenible (ODS)</strong></h6>\n<p style=\"text-align: justify;\"><br /><strong>ODS 4 – Educación de calidad</strong><br /></p>\n<p style=\"text-align: justify;\">La SdA promueve una educación inclusiva y equitativa mediante:</p>\n<ul>\n<li style=\"text-align: justify;\">Metodologías activas.</li>\n<li style=\"text-align: justify;\">Uso de tecnologías digitales.</li>\n<li style=\"text-align: justify;\">Adaptación a diferentes ritmos y estilos de aprendizaje (DUA). Contribuye a una formación técnica sólida y actualizada, orientada a la empleabilidad.<br /></li>\n</ul>\n<p style=\"text-align: justify;\"><strong>ODS 8 – Trabajo decente y crecimiento económico</strong></p>\n<p style=\"text-align: justify;\">El aprendizaje de transacciones en bases de datos prepara al alumnado para:</p>\n<ul>\n<li style=\"text-align: justify;\">Entornos laborales reales del sector tecnológico.</li>\n<li style=\"text-align: justify;\">Desarrollo de software fiable y seguro. Esto mejora su empleabilidad futura y su capacidad para integrarse en el mercado laboral TIC.</li>\n</ul>\n<p><strong>ODS 9 – Industria, innovación e infraestructura</strong><br /></p>\n<p>El uso de bases de datos robustas y transaccionales es esencial para:</p>\n<ul>\n<li style=\"text-align: justify;\">El desarrollo de infraestructuras digitales.</li>\n<li style=\"text-align: justify;\">La innovación tecnológica. La SdA fomenta el pensamiento técnico orientado a sistemas eficientes y sostenibles.<br /> </li>\n</ul>\n<p><strong>Relación con los Retos del Siglo XXI</strong></p>\n<p>Esta Situación de Aprendizaje contribuye a afrontar varios de los grandes retos actuales:</p>\n<ul>\n<li style=\"text-align: justify;\"><strong>Transformación digital</strong></li>\n</ul>\n<p>Uso responsable y eficiente de tecnologías de la información.<br />Comprensión del papel crítico de los datos en la sociedad digital.</p>\n<ul>\n<li><strong>Pensamiento crítico y resolución de problemas</strong></li>\n</ul>\n<p>Análisis de errores y toma de decisiones técnicas (commit vs rollback).<br />Simulación de fallos y consecuencias.<br /></p>\n<ul>\n<li><strong>Comunicación y creatividad</strong></li>\n</ul>\n<p>Elaboración de infografías y vídeos técnicos.<br />Traducción de conceptos complejos a formatos comprensibles.<br /></p>\n<ul>\n<li><strong>Trabajo colaborativo</strong></li>\n</ul>\n<p>Desarrollo de productos en equipo.<br />Responsabilidad compartida y organización del trabajo.<br /></p>\n<ul>\n<li><strong>Aprendizaje a lo largo de la vida</strong></li>\n</ul>\n<p>Uso de repositorios, documentación y recursos digitales.<br />Fomento de la autonomía en el aprendizaje técnico.<br /> <br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mossctig-z18k8o1jy</odePageId>
+  <odeParentPageId>page-mossctia-rs9plo8fb</odeParentPageId>
+  <pageName>2. Elementos curriculares</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2. Elementos curriculares</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2. Elementos curriculares</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mossctig-z18k8o1jy</odePageId>
+      <odeBlockId>20260427190453QMILLD</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mossctig-z18k8o1jy</odePageId>
+          <odeBlockId>20260427190453QMILLD</odeBlockId>
+          <odeIdeviceId>202604272029524215W3</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><h5 style="text-align: justify;"><strong>Situación de Aprendizaje: Uso de transacciones en MySQL</strong><br><strong>Módulo profesional: Bases de Datos</strong><br><strong>CFGS Desarrollo de Aplicaciones Web – 1.º curso</strong></h5>
+<p style="text-align: justify;">&nbsp;</p>
+<hr>
+<p style="text-align: justify;"><br><strong>Objetivos del módulo trabajados en la Situación de Aprendizaje</strong><br>Esta Situación de Aprendizaje contribuye al desarrollo de los siguientes objetivos del módulo de Bases de Datos, en cuanto que permite al alumnado:</p>
+<ul>
+<li style="text-align: justify;">Comprender la importancia de la integridad y consistencia de los datos en sistemas de información.</li>
+<li style="text-align: justify;">Utilizar el lenguaje SQL para la manipulación segura de datos en bases de datos relacionales.</li>
+<li style="text-align: justify;">Aplicar mecanismos de control de transacciones para garantizar la fiabilidad de las operaciones.</li>
+<li style="text-align: justify;">Detectar y gestionar errores derivados de operaciones de inserción, modificación y borrado de datos.</li>
+<li style="text-align: justify;">Adoptar buenas prácticas profesionales en el acceso y modificación de bases de datos.</li>
+<li style="text-align: justify;">Documentar y comunicar de forma clara soluciones técnicas relacionadas con la gestión de datos.</li>
+</ul>
+<hr>
+<h5><strong>Relación con las competencias profesionales, personales y sociales del título</strong></h5>
+<p style="text-align: justify;"><br>Esta Situación de Aprendizaje contribuye al desarrollo de varias competencias profesionales, personales y sociales establecidas para el título de Técnico Superior en Desarrollo de Aplicaciones Web, según el Real Decreto que lo regula:</p>
+<p style="text-align: justify;">🔹 Competencias profesionales</p>
+<ul>
+<li style="text-align: justify;">Desarrollar aplicaciones web utilizando tecnologías y herramientas adecuadas, asegurando la fiabilidad y consistencia de la información almacenada, mediante el uso correcto de transacciones en bases de datos.</li>
+<li style="text-align: justify;">Acceder y manipular bases de datos empleando lenguajes de consulta estructurados, aplicando mecanismos que garanticen la integridad y seguridad de los datos.</li>
+<li style="text-align: justify;">Resolver incidencias técnicas derivadas de errores en la manipulación de información, aplicando procedimientos de recuperación y buenas prácticas profesionales.</li>
+<li style="text-align: justify;">Documentar procesos y soluciones técnicas, facilitando el mantenimiento y comprensión de los sistemas desarrollados.</li>
+</ul>
+<p>🔹 Competencias personales</p>
+<ul>
+<li>Mostrar autonomía en el aprendizaje, utilizando documentación técnica, repositorios y recursos digitales para profundizar en el uso de transacciones.</li>
+<li>Desarrollar una actitud de rigor, precisión y responsabilidad ante la gestión de datos, comprendiendo las consecuencias de un uso incorrecto de los mismos.</li>
+<li>Valorar la calidad del software y la importancia de realizar pruebas y simulaciones de error antes de confirmar cambios en una base de datos.</li>
+</ul>
+<p>🔹 Competencias sociales<br></p>
+<ul>
+<li>Trabajar de forma colaborativa, participando activamente en equipos de trabajo para el desarrollo de productos digitales (infografía y vídeo).</li>
+<li>Comunicarse eficazmente con otros miembros del equipo y con terceros, utilizando un lenguaje técnico adecuado y formatos de comunicación comprensibles.</li>
+<li>Respetar las aportaciones del resto del grupo, cumpliendo los acuerdos y plazos establecidos durante el desarrollo del proyecto.</li>
+</ul>
+<hr>
+<h5><strong>Resultados de Aprendizaje movilizados y criterios de evaluación asociados</strong></h5>
+<p><br>La Situación de Aprendizaje moviliza principalmente el siguiente Resultado de Aprendizaje del módulo:</p>
+<p style="text-align: justify;">🔹Manipula bases de datos relacionales utilizando el lenguaje SQL, asegurando la integridad, consistencia y fiabilidad de los datos.</p>
+<p style="text-align: justify;">Criterios de evaluación asociados al RA:</p>
+<ul>
+<li style="text-align: justify;">Se han utilizado correctamente sentencias SQL de manipulación de datos en una base de datos MySQL.</li>
+<li style="text-align: justify;">Se han iniciado, confirmado y cancelado transacciones de forma adecuada.</li>
+<li style="text-align: justify;">Se han identificado situaciones en las que es necesario el uso de transacciones para evitar inconsistencias.</li>
+<li style="text-align: justify;">Se ha comprobado el efecto de la confirmación y reversión de transacciones sobre los datos almacenados.</li>
+<li style="text-align: justify;">Se han utilizado puntos de restauración (SAVEPOINT) para una gestión parcial de las transacciones.</li>
+<li style="text-align: justify;">Se han simulado errores en la ejecución de operaciones y aplicado mecanismos de recuperación.</li>
+<li style="text-align: justify;">Se ha explicado de forma clara y ordenada el funcionamiento de una transacción en MySQL mediante productos digitales.</li>
+<li style="text-align: justify;">Se han documentado las soluciones adoptadas empleando lenguajes técnicos y herramientas digitales adecuadas.</li>
+</ul>
+<hr>
+<h5><strong>Contenidos mínimos integrados en la Situación de Aprendizaje</strong></h5>
+<p><br>La Situación de Aprendizaje integra los siguientes contenidos mínimos del módulo de Bases de Datos, trabajados de forma práctica y contextualizada:</p>
+<p style="text-align: justify;">🔹 Lenguajes y sistemas de gestión de bases de datos<br></p>
+<p style="text-align: justify;">Utilización de un SGBD relacional (MySQL).<br>Uso de herramientas de administración de bases de datos.</p>
+<p style="text-align: justify;"><br>🔹 Lenguaje SQL: manipulación de datos<br></p>
+<p style="text-align: justify;">Sentencias INSERT, UPDATE y DELETE.<br>Ejecución controlada de operaciones de modificación de datos.</p>
+<p style="text-align: justify;"><br>🔹 Transacciones en bases de datos<br></p>
+<p style="text-align: justify;">Concepto de transacción.<br>Necesidad del uso de transacciones en aplicaciones reales.<br>Principios ACID:Atomicidad.<br>Consistencia.<br>Aislamiento.<br>Durabilidad.<br>Control manual de transacciones.<br>Confirmación y cancelación de cambios.<br>Uso de puntos de restauración (SAVEPOINT).<br>Autocommit.</p>
+<p style="text-align: justify;"><br>🔹 Gestión de errores e integridad de datos<br></p>
+<p style="text-align: justify;">Detección de errores en la ejecución de operaciones SQL.<br>Recuperación del estado consistente de la base de datos.<br>Prevención de inconsistencias en entornos multioperación.</p>
+<p style="text-align: justify;"><br>🔹 Documentación y comunicación técnica<br></p>
+<p style="text-align: justify;">Elaboración de productos digitales para la explicación de contenidos técnicos.<br>Uso de formatos visuales y audiovisuales para la documentación de procesos.<br>Comunicación clara y rigurosa de soluciones técnicas.<br>&nbsp;<br></p>
+<p style="text-align: justify;"></p><p class="clearfix"></p></div>
+            </div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"202604272029524215W3","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h5 style=\"text-align: justify;\"><strong>Situación de Aprendizaje: Uso de transacciones en MySQL</strong><br /><strong>Módulo profesional: Bases de Datos</strong><br /><strong>CFGS Desarrollo de Aplicaciones Web – 1.º curso</strong></h5>\n<p style=\"text-align: justify;\"> </p>\n<hr />\n<p style=\"text-align: justify;\"><br /><strong>Objetivos del módulo trabajados en la Situación de Aprendizaje</strong><br />Esta Situación de Aprendizaje contribuye al desarrollo de los siguientes objetivos del módulo de Bases de Datos, en cuanto que permite al alumnado:</p>\n<ul>\n<li style=\"text-align: justify;\">Comprender la importancia de la integridad y consistencia de los datos en sistemas de información.</li>\n<li style=\"text-align: justify;\">Utilizar el lenguaje SQL para la manipulación segura de datos en bases de datos relacionales.</li>\n<li style=\"text-align: justify;\">Aplicar mecanismos de control de transacciones para garantizar la fiabilidad de las operaciones.</li>\n<li style=\"text-align: justify;\">Detectar y gestionar errores derivados de operaciones de inserción, modificación y borrado de datos.</li>\n<li style=\"text-align: justify;\">Adoptar buenas prácticas profesionales en el acceso y modificación de bases de datos.</li>\n<li style=\"text-align: justify;\">Documentar y comunicar de forma clara soluciones técnicas relacionadas con la gestión de datos.</li>\n</ul>\n<hr />\n<h5><strong>Relación con las competencias profesionales, personales y sociales del título</strong></h5>\n<p style=\"text-align: justify;\"><br />Esta Situación de Aprendizaje contribuye al desarrollo de varias competencias profesionales, personales y sociales establecidas para el título de Técnico Superior en Desarrollo de Aplicaciones Web, según el Real Decreto que lo regula:</p>\n<p style=\"text-align: justify;\">🔹 Competencias profesionales</p>\n<ul>\n<li style=\"text-align: justify;\">Desarrollar aplicaciones web utilizando tecnologías y herramientas adecuadas, asegurando la fiabilidad y consistencia de la información almacenada, mediante el uso correcto de transacciones en bases de datos.</li>\n<li style=\"text-align: justify;\">Acceder y manipular bases de datos empleando lenguajes de consulta estructurados, aplicando mecanismos que garanticen la integridad y seguridad de los datos.</li>\n<li style=\"text-align: justify;\">Resolver incidencias técnicas derivadas de errores en la manipulación de información, aplicando procedimientos de recuperación y buenas prácticas profesionales.</li>\n<li style=\"text-align: justify;\">Documentar procesos y soluciones técnicas, facilitando el mantenimiento y comprensión de los sistemas desarrollados.</li>\n</ul>\n<p>🔹 Competencias personales</p>\n<ul>\n<li>Mostrar autonomía en el aprendizaje, utilizando documentación técnica, repositorios y recursos digitales para profundizar en el uso de transacciones.</li>\n<li>Desarrollar una actitud de rigor, precisión y responsabilidad ante la gestión de datos, comprendiendo las consecuencias de un uso incorrecto de los mismos.</li>\n<li>Valorar la calidad del software y la importancia de realizar pruebas y simulaciones de error antes de confirmar cambios en una base de datos.</li>\n</ul>\n<p>🔹 Competencias sociales<br /></p>\n<ul>\n<li>Trabajar de forma colaborativa, participando activamente en equipos de trabajo para el desarrollo de productos digitales (infografía y vídeo).</li>\n<li>Comunicarse eficazmente con otros miembros del equipo y con terceros, utilizando un lenguaje técnico adecuado y formatos de comunicación comprensibles.</li>\n<li>Respetar las aportaciones del resto del grupo, cumpliendo los acuerdos y plazos establecidos durante el desarrollo del proyecto.</li>\n</ul>\n<hr />\n<h5><strong>Resultados de Aprendizaje movilizados y criterios de evaluación asociados</strong></h5>\n<p><br />La Situación de Aprendizaje moviliza principalmente el siguiente Resultado de Aprendizaje del módulo:</p>\n<p style=\"text-align: justify;\">🔹Manipula bases de datos relacionales utilizando el lenguaje SQL, asegurando la integridad, consistencia y fiabilidad de los datos.</p>\n<p style=\"text-align: justify;\">Criterios de evaluación asociados al RA:</p>\n<ul>\n<li style=\"text-align: justify;\">Se han utilizado correctamente sentencias SQL de manipulación de datos en una base de datos MySQL.</li>\n<li style=\"text-align: justify;\">Se han iniciado, confirmado y cancelado transacciones de forma adecuada.</li>\n<li style=\"text-align: justify;\">Se han identificado situaciones en las que es necesario el uso de transacciones para evitar inconsistencias.</li>\n<li style=\"text-align: justify;\">Se ha comprobado el efecto de la confirmación y reversión de transacciones sobre los datos almacenados.</li>\n<li style=\"text-align: justify;\">Se han utilizado puntos de restauración (SAVEPOINT) para una gestión parcial de las transacciones.</li>\n<li style=\"text-align: justify;\">Se han simulado errores en la ejecución de operaciones y aplicado mecanismos de recuperación.</li>\n<li style=\"text-align: justify;\">Se ha explicado de forma clara y ordenada el funcionamiento de una transacción en MySQL mediante productos digitales.</li>\n<li style=\"text-align: justify;\">Se han documentado las soluciones adoptadas empleando lenguajes técnicos y herramientas digitales adecuadas.</li>\n</ul>\n<hr />\n<h5><strong>Contenidos mínimos integrados en la Situación de Aprendizaje</strong></h5>\n<p><br />La Situación de Aprendizaje integra los siguientes contenidos mínimos del módulo de Bases de Datos, trabajados de forma práctica y contextualizada:</p>\n<p style=\"text-align: justify;\">🔹 Lenguajes y sistemas de gestión de bases de datos<br /></p>\n<p style=\"text-align: justify;\">Utilización de un SGBD relacional (MySQL).<br />Uso de herramientas de administración de bases de datos.</p>\n<p style=\"text-align: justify;\"><br />🔹 Lenguaje SQL: manipulación de datos<br /></p>\n<p style=\"text-align: justify;\">Sentencias INSERT, UPDATE y DELETE.<br />Ejecución controlada de operaciones de modificación de datos.</p>\n<p style=\"text-align: justify;\"><br />🔹 Transacciones en bases de datos<br /></p>\n<p style=\"text-align: justify;\">Concepto de transacción.<br />Necesidad del uso de transacciones en aplicaciones reales.<br />Principios ACID:Atomicidad.<br />Consistencia.<br />Aislamiento.<br />Durabilidad.<br />Control manual de transacciones.<br />Confirmación y cancelación de cambios.<br />Uso de puntos de restauración (SAVEPOINT).<br />Autocommit.</p>\n<p style=\"text-align: justify;\"><br />🔹 Gestión de errores e integridad de datos<br /></p>\n<p style=\"text-align: justify;\">Detección de errores en la ejecución de operaciones SQL.<br />Recuperación del estado consistente de la base de datos.<br />Prevención de inconsistencias en entornos multioperación.</p>\n<p style=\"text-align: justify;\"><br />🔹 Documentación y comunicación técnica<br /></p>\n<p style=\"text-align: justify;\">Elaboración de productos digitales para la explicación de contenidos técnicos.<br />Uso de formatos visuales y audiovisuales para la documentación de procesos.<br />Comunicación clara y rigurosa de soluciones técnicas.<br /> <br /></p>\n<p style=\"text-align: justify;\"></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mossctih-51d1vw0bf</odePageId>
+  <odeParentPageId>page-mossctia-rs9plo8fb</odeParentPageId>
+  <pageName>3. Metodologías activas</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3. Metodologías activas</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3. Metodologías activas</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mossctih-51d1vw0bf</odePageId>
+      <odeBlockId>20260427190453QNHPCM</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mossctih-51d1vw0bf</odePageId>
+          <odeBlockId>20260427190453QNHPCM</odeBlockId>
+          <odeIdeviceId>20260427210047347EP5</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p style="text-align: justify;">La Situación de Aprendizaje se desarrolla mediante el uso de metodologías activas, con especial protagonismo del aprendizaje cooperativo, con el objetivo de situar al alumnado como agente activo de su propio aprendizaje y aproximar el proceso formativo a contextos profesionales reales del sector del desarrollo de aplicaciones web.</p>
+<h5 style="text-align: justify;"><strong>Aprendizaje basado en tareas y proyectos</strong></h5>
+<p style="text-align: justify;"><br>El alumnado aborda un problema técnico realista (garantizar la integridad de los datos mediante transacciones en MySQL) y desarrolla productos finales con una finalidad concreta: explicar, documentar y demostrar el uso correcto de las transacciones.</p>
+<h5 style="text-align: justify;"><br><strong>Aprendizaje práctico y experiencial</strong></h5>
+<p style="text-align: justify;"><br>Los contenidos se trabajan a partir de la experimentación directa con bases de datos, la simulación de errores y la validación de soluciones técnicas, favoreciendo un aprendizaje significativo.<br></p>
+<h5 style="text-align: justify;"><br><strong>Trabajo cooperativo</strong></h5>
+<p style="text-align: justify;"><br>El trabajo cooperativo constituye un eje clave de la SdA y se articula mediante:</p>
+<ul>
+<li style="text-align: justify;">Pequeños grupos de trabajo (3–4 personas) para el desarrollo de la infografía interactiva y el vídeo.</li>
+<li style="text-align: justify;">Reparto equilibrado de roles (por ejemplo: coordinador/a, responsable técnico, diseñador/a de contenidos, portavoz), fomentando la corresponsabilidad.</li>
+<li style="text-align: justify;">Interdependencia positiva, ya que el éxito del producto final depende de la aportación de todos los miembros del grupo.</li>
+<li style="text-align: justify;">Responsabilidad individual y grupal, valorándose tanto el resultado final como el proceso seguido.</li>
+<li style="text-align: justify;">Comunicación y negociación, necesarias para tomar decisiones técnicas (uso de COMMIT, ROLLBACK, SAVEPOINT) y organizativas.<br></li>
+</ul>
+<p style="text-align: justify;"></p><p class="clearfix"></p></div>
+            </div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260427210047347EP5","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">La Situación de Aprendizaje se desarrolla mediante el uso de metodologías activas, con especial protagonismo del aprendizaje cooperativo, con el objetivo de situar al alumnado como agente activo de su propio aprendizaje y aproximar el proceso formativo a contextos profesionales reales del sector del desarrollo de aplicaciones web.</p>\n<h5 style=\"text-align: justify;\"><strong>Aprendizaje basado en tareas y proyectos</strong></h5>\n<p style=\"text-align: justify;\"><br />El alumnado aborda un problema técnico realista (garantizar la integridad de los datos mediante transacciones en MySQL) y desarrolla productos finales con una finalidad concreta: explicar, documentar y demostrar el uso correcto de las transacciones.</p>\n<h5 style=\"text-align: justify;\"><br /><strong>Aprendizaje práctico y experiencial</strong></h5>\n<p style=\"text-align: justify;\"><br />Los contenidos se trabajan a partir de la experimentación directa con bases de datos, la simulación de errores y la validación de soluciones técnicas, favoreciendo un aprendizaje significativo.<br /></p>\n<h5 style=\"text-align: justify;\"><br /><strong>Trabajo cooperativo</strong></h5>\n<p style=\"text-align: justify;\"><br />El trabajo cooperativo constituye un eje clave de la SdA y se articula mediante:</p>\n<ul>\n<li style=\"text-align: justify;\">Pequeños grupos de trabajo (3–4 personas) para el desarrollo de la infografía interactiva y el vídeo.</li>\n<li style=\"text-align: justify;\">Reparto equilibrado de roles (por ejemplo: coordinador/a, responsable técnico, diseñador/a de contenidos, portavoz), fomentando la corresponsabilidad.</li>\n<li style=\"text-align: justify;\">Interdependencia positiva, ya que el éxito del producto final depende de la aportación de todos los miembros del grupo.</li>\n<li style=\"text-align: justify;\">Responsabilidad individual y grupal, valorándose tanto el resultado final como el proceso seguido.</li>\n<li style=\"text-align: justify;\">Comunicación y negociación, necesarias para tomar decisiones técnicas (uso de COMMIT, ROLLBACK, SAVEPOINT) y organizativas.<br /></li>\n</ul>\n<p style=\"text-align: justify;\"></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mossctii-fi6leie08</odePageId>
+  <odeParentPageId>page-mossctia-rs9plo8fb</odeParentPageId>
+  <pageName>4. Vinculación con proyectos y programas del centro</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4. Vinculación con proyectos y programas del centro</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Vinculación con proyectos y programas del centro</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>4. Vinculación con proyectos y programas del centro</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mossctii-fi6leie08</odePageId>
+      <odeBlockId>block-1777996714966-g1etw4vtf</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mossctii-fi6leie08</odePageId>
+          <odeBlockId>block-1777996714966-g1etw4vtf</odeBlockId>
+          <odeIdeviceId>idevice-1777996714963-1unwx9cqg</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h5><strong>Vinculación con el proyecto de digitalización de centro (PIC)</strong></h5>
+<p>El Plan de Digitalización no solo busca que el alumnado use tecnología, sino que alcance un uso crítico y ético de la misma. Trabajar transacciones aporta a este objetivo en tres dimensiones:</p>
+<ul>
+<li><strong>Cultura de la Fiabilidad</strong>: El alumnado comprende que una herramienta digital no es crítica por "existir", sino por garantizar la veracidad de la información. Aprenden que el software debe diseñarse para fallar sin corromper la realidad (el dato).</li>
+<li><strong>Pensamiento Sistémico</strong>: Al configurar transacciones, el alumno deja de ver instrucciones aisladas y empieza a entender procesos de negocio completos. Esto fomenta una visión crítica sobre cómo la automatización afecta a la seguridad de la información en las organizaciones.</li>
+<li><strong>Responsabilidad Profesional</strong>: Se introduce el concepto de "operación atómica". El uso crítico implica ser consciente de las consecuencias de un sistema mal diseñado (ej. un registro duplicado o una pérdida de dinero digital), promoviendo una ética del desarrollo de software.</li>
+</ul>
+<h5><br /><strong>Vinculación con el Campeonato de FP "Skills"</strong></h5>
+<p>La participación en las Skills (especialmente en la modalidad de Desarrollo Web o IT Software) exige una preparación para escenarios de alta presión y requisitos técnicos estrictos. Las transacciones son clave en este contexto:</p>
+<ul>
+<li><strong>Capacitación Técnica Avanzada</strong>: Los retos de las Skills suelen incluir módulos de gestión de datos complejos donde el acceso concurrente es habitual. Dominar las transacciones sitúa al alumno en un nivel competitivo, permitiéndole resolver desafíos donde la consistencia es un requisito eliminatorio.</li>
+<li><strong>Resolución de Retos bajo Estrés</strong>: Las Skills simulan entornos de producción reales. El alumnado se capacita para diseñar soluciones robustas que no fallen ante interrupciones, una habilidad que los jueces valoran como signo de madurez técnica.</li>
+<li><strong>Mentalidad de "Zero Errors"</strong>: La metodología de trabajo necesaria para implementar transacciones (analizar qué puede fallar, preparar el ROLLBACK, asegurar el COMMIT) es exactamente la mentalidad necesaria para ejecutar con éxito las pruebas del campeonato.<br /> </li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777996714963-1unwx9cqg","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h5><strong>Vinculación con el proyecto de digitalización de centro (PIC)</strong></h5>\n<p>El Plan de Digitalización no solo busca que el alumnado use tecnología, sino que alcance un uso crítico y ético de la misma. Trabajar transacciones aporta a este objetivo en tres dimensiones:</p>\n<ul>\n<li><strong>Cultura de la Fiabilidad</strong>: El alumnado comprende que una herramienta digital no es crítica por \"existir\", sino por garantizar la veracidad de la información. Aprenden que el software debe diseñarse para fallar sin corromper la realidad (el dato).</li>\n<li><strong>Pensamiento Sistémico</strong>: Al configurar transacciones, el alumno deja de ver instrucciones aisladas y empieza a entender procesos de negocio completos. Esto fomenta una visión crítica sobre cómo la automatización afecta a la seguridad de la información en las organizaciones.</li>\n<li><strong>Responsabilidad Profesional</strong>: Se introduce el concepto de \"operación atómica\". El uso crítico implica ser consciente de las consecuencias de un sistema mal diseñado (ej. un registro duplicado o una pérdida de dinero digital), promoviendo una ética del desarrollo de software.</li>\n</ul>\n<h5><br /><strong>Vinculación con el Campeonato de FP \"Skills\"</strong></h5>\n<p>La participación en las Skills (especialmente en la modalidad de Desarrollo Web o IT Software) exige una preparación para escenarios de alta presión y requisitos técnicos estrictos. Las transacciones son clave en este contexto:</p>\n<ul>\n<li><strong>Capacitación Técnica Avanzada</strong>: Los retos de las Skills suelen incluir módulos de gestión de datos complejos donde el acceso concurrente es habitual. Dominar las transacciones sitúa al alumno en un nivel competitivo, permitiéndole resolver desafíos donde la consistencia es un requisito eliminatorio.</li>\n<li><strong>Resolución de Retos bajo Estrés</strong>: Las Skills simulan entornos de producción reales. El alumnado se capacita para diseñar soluciones robustas que no fallen ante interrupciones, una habilidad que los jueces valoran como signo de madurez técnica.</li>\n<li><strong>Mentalidad de \"Zero Errors\"</strong>: La metodología de trabajo necesaria para implementar transacciones (analizar qué puede fallar, preparar el ROLLBACK, asegurar el COMMIT) es exactamente la mentalidad necesaria para ejecutar con éxito las pruebas del campeonato.<br /> </li>\n</ul>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778001951321-1bimucnzn</odePageId>
+  <odeParentPageId>page-mossctia-rs9plo8fb</odeParentPageId>
+  <pageName>5. Actividades complementarias y extraescolares</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>5. Actividades complementarias y extraescolares</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>5. Actividades complementarias y extraescolares</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778001951321-1bimucnzn</odePageId>
+      <odeBlockId>block-1778001958559-f6gdqzqfv</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778001951321-1bimucnzn</odePageId>
+          <odeBlockId>block-1778001958559-f6gdqzqfv</odeBlockId>
+          <odeIdeviceId>idevice-1778001958557-3y7twrtkc</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h5><strong> Actividades Complementarias</strong></h5>
+<p>Estas actividades buscan que el alumnado vea "en vivo" la importancia de la integridad de los datos que están programando en MySQL.</p>
+<p><strong>Visita Técnica a una Empresa de Desarrollo de Software (Backend Focus):</strong></p>
+<p>Visitar una empresa local que gestione grandes volúmenes de transacciones (ej. una fintech, una empresa de logística o una consultora de e-commerce). El objetivo es hablar con los DBAs (administradores de bases de datos) sobre qué ocurre cuando una transacción falla en producción.<br /></p>
+<p><strong>Jornada de Observación en la Sede de un "Socio Tecnológico" del Centro:</strong></p>
+<p>Desplazamiento a las oficinas de una entidad que colabore con el centro para ver cómo monitorizan en tiempo real el tráfico de datos y la salud de sus servidores.<br /></p>
+<h5><strong>Actividades Extraescolares</strong></h5>
+<p></p>
+<p><strong>Participación en Hackathon local:</strong></p>
+<p>Inscripción en evento donde deben resolver retos de programación centrados en el acceso a datos.<br /></p>
+<p><strong>Asistencia a Feria Tecnológica:</strong></p>
+<p>Asistir a ponencias sobre el futuro de las bases de datos o la ciberseguridad.<br /><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778001958557-3y7twrtkc","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h5><strong> Actividades Complementarias</strong></h5>\n<p>Estas actividades buscan que el alumnado vea \"en vivo\" la importancia de la integridad de los datos que están programando en MySQL.</p>\n<p><strong>Visita Técnica a una Empresa de Desarrollo de Software (Backend Focus):</strong></p>\n<p>Visitar una empresa local que gestione grandes volúmenes de transacciones (ej. una fintech, una empresa de logística o una consultora de e-commerce). El objetivo es hablar con los DBAs (administradores de bases de datos) sobre qué ocurre cuando una transacción falla en producción.<br /></p>\n<p><strong>Jornada de Observación en la Sede de un \"Socio Tecnológico\" del Centro:</strong></p>\n<p>Desplazamiento a las oficinas de una entidad que colabore con el centro para ver cómo monitorizan en tiempo real el tráfico de datos y la salud de sus servidores.<br /></p>\n<h5><strong>Actividades Extraescolares</strong></h5>\n<p></p>\n<p><strong>Participación en Hackathon local:</strong></p>\n<p>Inscripción en evento donde deben resolver retos de programación centrados en el acceso a datos.<br /></p>\n<p><strong>Asistencia a Feria Tecnológica:</strong></p>\n<p>Asistir a ponencias sobre el futuro de las bases de datos o la ciberseguridad.<br /><br /></p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778002323649-k8ipvznf9</odePageId>
+  <odeParentPageId>page-mossctia-rs9plo8fb</odeParentPageId>
+  <pageName>6. Atribución y descarga</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>6. Atribución y descarga</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>6. Atribución y descarga</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778002323649-k8ipvznf9</odePageId>
+      <odeBlockId>block-1778002803260-q9l5ema9h</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778002323649-k8ipvznf9</odePageId>
+          <odeBlockId>block-1778002803260-q9l5ema9h</odeBlockId>
+          <odeIdeviceId>idevice-1778002803258-ktokcmpa4</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Esta Situación de Aprendizaje se publica bajo la licencia Creative Commons Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0).</p>
+<p>Usted es libre de:</p>
+<p><strong>Compartir</strong>: copiar y redistribuir el material en cualquier medio o formato.<br /><strong>Adaptar</strong>: remezclar, transformar y construir a partir del material para cualquier propósito, incluso comercialmente.<br /></p>
+<p>Bajo los siguientes términos:</p>
+<p><strong>Atribución</strong>: Debe dar crédito de manera adecuada, brindar un enlace a la licencia e indicar si se han realizado cambios.<br /><strong>Compartir Igual</strong>: Si remezcla, transforma o crea a partir del material, debe distribuir sus contribuciones bajo la misma licencia que el original.</p>
+<p>Puede acceder a la licencia desde <a href="https://creativecommons.org/licenses/by-sa/4.0/" title="">aquí</a>.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778002803258-ktokcmpa4","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Esta Situación de Aprendizaje se publica bajo la licencia Creative Commons Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0).</p>\n<p>Usted es libre de:</p>\n<p><strong>Compartir</strong>: copiar y redistribuir el material en cualquier medio o formato.<br /><strong>Adaptar</strong>: remezclar, transformar y construir a partir del material para cualquier propósito, incluso comercialmente.<br /></p>\n<p>Bajo los siguientes términos:</p>\n<p><strong>Atribución</strong>: Debe dar crédito de manera adecuada, brindar un enlace a la licencia e indicar si se han realizado cambios.<br /><strong>Compartir Igual</strong>: Si remezcla, transforma o crea a partir del material, debe distribuir sus contribuciones bajo la misma licencia que el original.</p>\n<p>Puede acceder a la licencia desde <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" title=\"\">aquí</a>.</p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778002323649-k8ipvznf9</odePageId>
+      <odeBlockId>block-1778003311028-wstonzagb</odeBlockId>
+      <blockName>Descarga esta situación de aprendizaje</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778002323649-k8ipvznf9</odePageId>
+          <odeBlockId>block-1778003311028-wstonzagb</odeBlockId>
+          <odeIdeviceId>idevice-1778003311027-35q8wnn10</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general de este enlace de descarga</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">Transacciones en MySQL</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido ha sido creado por María Goitia Fuertes con <a href="https://exelearning.net/">eXeLearning</a>, editor libre y de código abierto para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descarga fichero .ELPX</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
